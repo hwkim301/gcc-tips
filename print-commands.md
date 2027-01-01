@@ -28,8 +28,7 @@ COLLECT_GCC_OPTIONS='-mtune=generic' '-march=x86-64' '-dumpdir' 'a.'
 
 Here's what the [gcc manual](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html?#index-_0023_0023_0023) says for `-###`.
 
-> 
-Like -v except the commands are not executed and arguments are quoted unless they contain only alphanumeric characters or ./-_. This is useful for shell scripts to capture the driver-generated command lines.
+> Like -v except the commands are not executed and arguments are quoted unless they contain only alphanumeric characters or ./-_. This is useful for shell scripts to capture the driver-generated command lines.
 
 ## Tips 
 
