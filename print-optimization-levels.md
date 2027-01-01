@@ -311,7 +311,7 @@ $ gcc -Q --help=optimizers -Os
 $ gcc -Q --help=optimizers -Ofast
 ```
 
-You can check whcih optimization flags are turned on from GCC's [Options That Control Optimization page](https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html).
+You can check which optimization flags are turned on from GCC's [Options That Control Optimization page](https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html).
 
 [1]: https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html
 
